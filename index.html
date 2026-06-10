@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Eko Putra Nugraha - Portfolio</title>
+  <meta name="description" content="Portfolio of Eko Putra Nugraha, a Computer Engineering graduate focused on Android, IoT, web development, and practical digital systems." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="noise"></div>
+  <div class="cursor-light" aria-hidden="true"></div>
+
+  <main class="site-shell">
+    <header class="topbar">
+      <a class="brand" href="#home">Eko.</a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="#work">Work</a>
+        <a href="#skills">Skills</a>
+        <a href="#journey">Journey</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="theme-toggle" type="button" aria-label="Switch color mode">
+        <span aria-hidden="true">BW</span>
+      </button>
+    </header>
+
+    <section class="hero" id="home">
+      <div class="hero-copy reveal">
+        <p class="eyebrow">Computer Engineering Graduate / Android / IoT / Web</p>
+        <h1>Creative systems for Android, IoT, and web.</h1>
+        <p class="lead">
+          I am Eko Putra Nugraha, a fresh graduate building practical digital products with useful features, readable systems, and polished user experience.
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn primary" href="#work">Explore work</a>
+          <a class="btn secondary" href="mailto:ekonugraha896@gmail.com">Email me</a>
+        </div>
+      </div>
+
+      <div class="hero-stage reveal delay-1" aria-label="Portfolio visual composition">
+        <div class="stage-card profile-card">
+          <span class="card-kicker">Profile</span>
+          <strong>Eko Putra Nugraha</strong>
+          <p>Bekasi, West Java</p>
+        </div>
+        <div class="stage-card signal-card">
+          <span class="signal-line"></span>
+          <span class="signal-line short"></span>
+          <span class="signal-line tiny"></span>
+          <p>Building tools for real-world problems.</p>
+        </div>
+        <div class="stage-card stack-card">
+          <span>Kotlin</span>
+          <span>Firebase</span>
+          <span>ESP32</span>
+          <span>Mapbox</span>
+        </div>
+        <div class="stage-ring"></div>
+      </div>
+    </section>
+
+    <section class="ticker" aria-label="Technology focus">
+      <div class="ticker-track">
+        <span>Android Development</span>
+        <span>IoT Systems</span>
+        <span>Firebase</span>
+        <span>Supabase</span>
+        <span>Web Interfaces</span>
+        <span>Technical Support</span>
+        <span>Android Development</span>
+        <span>IoT Systems</span>
+      </div>
+    </section>
+
+    <section class="section intro-section">
+      <div class="section-label">About</div>
+      <div class="intro-grid">
+        <article class="large-note reveal">
+          <h2>I like building products that feel simple on the surface but work carefully underneath.</h2>
+        </article>
+        <article class="note-card reveal delay-1">
+          <span>01</span>
+          <h3>Mobile</h3>
+          <p>Android apps with Kotlin, Java, Firebase, and clean user flows.</p>
+        </article>
+        <article class="note-card reveal delay-2">
+          <span>02</span>
+          <h3>Connected Systems</h3>
+          <p>IoT projects using ESP32, sensor data, real-time databases, and alerts.</p>
+        </article>
+        <article class="note-card reveal delay-3">
+          <span>03</span>
+          <h3>Web</h3>
+          <p>Responsive interfaces with structured content and interactive details.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section work-section" id="work">
+      <div class="section-heading">
+        <div class="section-label">Selected Work</div>
+        <h2>Projects with a practical reason to exist.</h2>
+      </div>
+
+      <div class="project-list">
+        <article class="project-card reveal">
+          <div class="project-visual flodee-visual">
+            <span class="visual-tag">Flood Monitor</span>
+            <div class="flodee-screenshot-strip">
+              <div class="flodee-shot-frame home-shot" data-missing-label="iPhone 14 & 15 Pro Max - 16.png">
+                <img src="assets/iPhone 14 &amp; 15 Pro Max - 16.png" alt="Flodee home screen screenshot" />
+              </div>
+              <div class="flodee-shot-frame weather-shot" data-missing-label="iPhone 14 & 15 Pro Max - 19.png">
+                <img src="assets/iPhone 14 &amp; 15 Pro Max - 19.png" alt="Flodee weather screen screenshot" />
+              </div>
+              <div class="flodee-shot-frame history-shot" data-missing-label="iPhone 14 & 15 Pro Max - 17.png">
+                <img src="assets/iPhone 14 &amp; 15 Pro Max - 17.png" alt="Flodee history screen screenshot" />
+              </div>
+            </div>
+          </div>
+          <div class="project-content">
+            <p class="project-type">Android / IoT / Final Project</p>
+            <h3>Flodee</h3>
+            <p>
+              IoT-based flood monitoring application for vehicle owners. It uses ESP32 sensor data, Firebase Realtime Database, weather information, and Firebase Cloud Messaging for early warnings.
+            </p>
+            <div class="chips">
+              <span>Kotlin</span>
+              <span>Firebase</span>
+              <span>ESP32</span>
+              <span>OpenWeatherMap</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reverse reveal">
+          <div class="project-visual bankster-visual">
+            <span class="visual-tag">Route Finder</span>
+            <div class="image-stack">
+              <img class="bankster-home-img" src="assets/bankster-home.png" alt="Bankster home page screenshot" />
+              <img class="bankster-route-img" src="assets/bankster-route.png" alt="Bankster route preview screenshot" />
+            </div>
+          </div>
+          <div class="project-content">
+            <p class="project-type">Web App / Academic Project</p>
+            <h3>Bankster</h3>
+            <p>
+              Static web application for finding bank branches and ATM service locations in Bandung with search, filters, route guidance, bilingual pages, Supabase, and Mapbox.
+            </p>
+            <div class="chips">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+              <span>Supabase</span>
+              <span>Mapbox</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-visual street-visual">
+            <span class="visual-tag">Street View</span>
+            <div class="street-mark">
+              <div class="street-device">
+                <div class="street-skyline">
+                  <span></span>
+                  <span></span>
+                  <span></span>
+                </div>
+                <div class="street-road">
+                  <span class="road-line center"></span>
+                  <span class="road-line left"></span>
+                  <span class="road-line right"></span>
+                </div>
+              </div>
+              <div class="map-pin">
+                <span></span>
+              </div>
+              <div class="scan-frame">
+                <span></span>
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+            </div>
+          </div>
+          <div class="project-content">
+            <p class="project-type">Android / Internship Project</p>
+            <h3>Android-Based Street View Application</h3>
+            <p>
+              Internship project at PT Infiniti Putera Omega focused on location-based features, street-level imagery display, testing, debugging, and performance optimization.
+            </p>
+            <div class="chips">
+              <span>Android Studio</span>
+              <span>Java</span>
+              <span>Kotlin</span>
+              <span>Testing</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section skills-section" id="skills">
+      <div class="section-heading">
+        <div class="section-label">Skills</div>
+        <h2>The toolkit behind the work.</h2>
+      </div>
+      <div class="skills-board reveal">
+        <div class="skill-column">
+          <h3>Development</h3>
+          <p>Kotlin, Java, JavaScript, HTML, CSS, Git</p>
+        </div>
+        <div class="skill-column">
+          <h3>Platforms</h3>
+          <p>Android Studio, Firebase, Supabase, Mapbox, ESP32</p>
+        </div>
+        <div class="skill-column">
+          <h3>Workflow</h3>
+          <p>Testing, debugging, documentation, troubleshooting, problem solving</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section journey-section" id="journey">
+      <div class="section-label">Journey</div>
+      <article class="journey-card reveal">
+        <div>
+          <p class="project-type">June 2024 - August 2024</p>
+          <h2>IT Support Intern</h2>
+          <p>PT Infiniti Putera Omega</p>
+        </div>
+        <ul>
+          <li>Supported Android-based street view application development using Android Studio.</li>
+          <li>Assisted with troubleshooting, testing, debugging, and documentation.</li>
+          <li>Helped improve application performance and project delivery quality.</li>
+        </ul>
+      </article>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="contact-card reveal">
+        <div class="contact-side">
+          <p class="eyebrow">Available for opportunities</p>
+          <div class="contact-orbit" aria-hidden="true">
+            <div class="orbit-core">EPN</div>
+            <span class="orbit-node mail-node">@</span>
+            <span class="orbit-node code-node">{ }</span>
+            <span class="orbit-node pin-node"></span>
+            <span class="orbit-line line-one"></span>
+            <span class="orbit-line line-two"></span>
+          </div>
+          <div class="contact-links">
+            <a href="mailto:ekonugraha896@gmail.com">ekonugraha896@gmail.com</a>
+            <a href="https://github.com/EkoPutraNugraha" target="_blank" rel="noreferrer">github.com/EkoPutraNugraha</a>
+            <span>Bekasi, West Java, Indonesia</span>
+          </div>
+        </div>
+        <div class="contact-copy">
+          <h2>Let's turn ideas into useful digital products.</h2>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
