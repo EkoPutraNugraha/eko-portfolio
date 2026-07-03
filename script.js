@@ -8,11 +8,20 @@ const projectImages = Array.from(document.querySelectorAll(".flodee-shot-frame i
 const savedMode = localStorage.getItem("eko-portfolio-mode") || "light";
 body.classList.toggle("dark-mode", savedMode === "dark");
 
+const updateThemeToggleLabel = () => {
+  if (!themeToggle) return;
+  const isDark = body.classList.contains("dark-mode");
+  themeToggle.setAttribute("aria-label", isDark ? "Switch to light mode" : "Switch to dark mode");
+};
+
+updateThemeToggleLabel();
+
 if (themeToggle) {
   themeToggle.addEventListener("click", () => {
     const nextMode = body.classList.contains("dark-mode") ? "light" : "dark";
     body.classList.toggle("dark-mode", nextMode === "dark");
     localStorage.setItem("eko-portfolio-mode", nextMode);
+    updateThemeToggleLabel();
   });
 }
 
